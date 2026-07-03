@@ -1,0 +1,6 @@
+@BrightSmiles_HostAddress = http://localhost:5023
+
+GET {{BrightSmiles_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
